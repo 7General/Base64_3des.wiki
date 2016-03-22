@@ -50,8 +50,8 @@
 
 ```
 
-## 3: 方法使用
- 3.1 对文本加密
+## 2: 方法使用
+ 2.1 对文本加密
 ```ruby
 // 对文本处理
     NSString *str = [NSString stringWithFormat:@"5YyX5Lqs"];
@@ -60,7 +60,7 @@
     NSLog(@"Str=======>>%@",[HZCommanFunc base64StringFromText:str1]);  //可使用宏调用
 ```
  
-3.2 对文件处理
+2.2 对文件处理
 // 对文件处理
 ```ruby
 // 对文件处理
